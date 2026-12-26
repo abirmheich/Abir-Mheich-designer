@@ -174,6 +174,9 @@ footer h2 em{color:var(--blush)}
 .contacts div{border-top:1px solid rgba(245,240,232,.35);padding-top:16px;overflow-wrap:anywhere}
 .contacts small{display:block;color:var(--stone);font-weight:600;font-size:.8rem}
 .contacts span{font:400 1.15rem/1.7 var(--sans)}
+.contact-icon{display:inline-block;width:1.15em;height:1.15em;flex:none;vertical-align:-.2em}
+.contact-label a{display:inline-flex;align-items:center}
+.contact-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .base{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:88px;font-size:.8rem}
 
 :root[lang="ar"] h2,:root[lang="ar"] h3,:root[lang="ar"] em,:root[lang="ar"] .ph b{letter-spacing:0;font-style:normal}
@@ -283,9 +286,9 @@ h1{font-size:10vw !important}
   <div class="grid">
     <!-- To add a real image: style="--img:url('your-image.jpg')" on .frame, then delete the .ph block -->
     <article class="p1" data-category="branding">
-      <a href="lillys.html" aria-label="View Lilly's packaging case study">
+      <a href="lillys.html" aria-label="View Lillys packaging case study">
         <div class="frame" style="--img:url('assets/lillys/lillys-cover.jpg');--tone:#E8BFC5;--fg:#292522"></div>
-        <div class="cap"><h3 data-t="n1">Lilly’s</h3><p data-t="c1">Brand Refresh</p></div>
+        <div class="cap"><h3 data-t="n1">Lillys</h3><p data-t="c1">Brand Refresh</p></div>
       </a>
     </article>
     <article class="p2" data-category="branding">
@@ -351,15 +354,24 @@ h1{font-size:10vw !important}
 <footer class="wrap" id="contact">
   <h2 data-t="foot">Let’s tell your <em>story.</em></h2>
   <div class="contacts">
-    <div><small data-t="email">Email</small><span data-t="addE">Add your email</span></div>
-    <div><small data-t="ig">Instagram</small><span data-t="addI">Add your handle</span></div>
-<div><small data-t="li">WhatsApp</small><span><a href="https://wa.me/96181271815" target="_blank" rel="noopener" dir="ltr">+961 81 271 815</a></span></div>  </div>
+    <div><small data-t="email">Email</small><span><a href="mailto:abirmheich874@gmail.com" dir="ltr">abirmheich874@gmail.com</a></span></div>
+    <div>
+      <small data-t="ig">Instagram</small>
+      <span><a href="https://www.instagram.com/abirart8?dmpr=MTZ0b2ticGtnenkweQ==" target="_blank" rel="noopener noreferrer" dir="ltr" aria-label="Instagram @abirart8"><svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg><span>@abirart8</span></a></span>
+    </div>
+    <div>
+      <small class="contact-label"><a href="tel:+96181271815"><svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.14 4.2 2 2 0 0 1 4.13 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.1-.45c.9.34 1.84.58 2.8.7a2 2 0 0 1 1.73 2.04z"/></svg><span class="contact-sr-only" data-t="call">Call us</span></a></small>
+      <span><a href="tel:+96181271815" dir="ltr">+961 81 271 815</a></span>
+    </div>
+  </div>
   <div class="base"><span class="brand">ABIR MHEICH<sup>®</sup></span><span data-t="role">Graphic Designer &amp; Art Director</span><a href="#top" data-t="up">Back to top ↑</a></div>
 </footer>
 
 <script>
 const ar={pc:"مكان صورتك",scroll:"مرّر للاستكشاف",work:"الأعمال",about:"نبذة",contact:"تواصل",h1:"عقل مبدع. حكايات بصرية.",role:"مصمّمة غرافيك ومديرة فنية",cta:"استكشف أعمالي",sel:"أعمال مختارة",selp:"علامات تجارية وتصميم تحريري وحكاية بصرية متحركة بالذكاء الاصطناعي.",filterAll:"جميع الأعمال",filterBrand:"العلامات والتصميم التحريري",filterMotion:"الحركة البصرية بالذكاء الاصطناعي",motionLabel:"الحركة والحكاية البصرية بالذكاء الاصطناعي",n1:"<bdi>Lilly’s</bdi>",n2:"<bdi>Alpa Academy</bdi>",n3:"تصميم الكتب",s1:"مكان صورة المشروع · <bdi>4:5</bdi>",s3:"مكان صورة المشروع · صفحتان متقابلتان",c1:"تجديد العلامة التجارية",c2:"الهوية البصرية",c3:"أعمال مختارة",ai1:"إعلانات بالذكاء الاصطناعي",ai2:"حكايات بالذكاء الاصطناعي",ai3:"تجارب بصرية بالذكاء الاصطناعي",aiRole1:"المفهوم · الإدارة الفنية · إنتاج الذكاء الاصطناعي",aiRole2:"المفهوم · الإخراج · الحركة",aiRole3:"البحث · الإخراج البصري · ما بعد الإنتاج",videoPlaceholder:"مكان معاينة الفيديو",abt:"نبذة",intro:"أنا عبير، مصمّمة غرافيك ومديرة فنية. أحوّل الأفكار إلى هويات وصفحات وصور لها حكاية ترويها.",d1:"الإدارة الفنية",d3:"تصميم الكتب والمطبوعات",foot:"لنروِ <em>حكايتك.</em>",email:"البريد الإلكتروني",ig:"إنستغرام",li:"لينكدإن",addE:"أضيفي بريدك",addI:"أضيفي حسابك",addL:"أضيفي ملفك",up:"إلى الأعلى ↑"};
 const els=[...document.querySelectorAll('[data-t]')];
+ar.call="اتصل بنا";
+ar.n1="<bdi>Lillys</bdi>";
 const en=els.map(e=>e.innerHTML);
 const btn=document.getElementById('lang'), root=document.documentElement;
 function set(l){
