@@ -164,6 +164,10 @@ h3{font:500 clamp(1.6rem,2.6vw,2.3rem)/1.2 var(--serif)}
 .about h2{font-size:clamp(1.8rem,2.6vw,2.4rem);color:var(--burgundy);font-style:italic}
 .about p.big{font:300 clamp(1.5rem,2.9vw,2.6rem)/1.55 var(--sans);text-wrap:balance}
 .disc{list-style:none;display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:48px;padding-top:24px;border-top:1px solid var(--ink);font-weight:500}
+.tools{display:grid;gap:6px;margin-top:24px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
+.tools-label{color:var(--burgundy);font:600 .68rem/1.4 var(--sans);letter-spacing:.16em}
+.tools-list{color:color-mix(in srgb,var(--ink) 78%,var(--burgundy));font-size:.9rem}
+:root[lang="ar"] .tools-label{font-size:.85rem;letter-spacing:0}
 
 footer :focus-visible{outline-color:var(--ivory)}
 footer .brand sup{color:var(--stone)}
@@ -343,6 +347,10 @@ h1{font-size:10vw !important}
     <div style="display:block">
       <p class="big" data-t="intro">I’m Abir, a graphic designer and art director. I shape ideas into identities, pages and images that have a story to tell.</p>
       <ul class="disc"><li data-t="d1">Art Direction</li><li data-t="c2">Brand Identity</li><li data-t="d3">Book &amp; Editorial Design</li></ul>
+      <div class="tools">
+        <p class="tools-label" data-t="toolsHeading">TOOLS</p>
+        <p class="tools-list" dir="ltr">Illustrator · Photoshop · InDesign · Claude</p>
+      </div>
     </div>
   </div>
 </section>
@@ -358,7 +366,7 @@ h1{font-size:10vw !important}
 </footer>
 
 <script>
-const ar={pc:"مكان صورتك",scroll:"مرّر للاستكشاف",work:"الأعمال",about:"نبذة",contact:"تواصل",h1:"عقل مبدع. حكايات بصرية.",role:"مصمّمة غرافيك ومديرة فنية",cta:"استكشف أعمالي",sel:"أعمال مختارة",selp:"علامات تجارية وتصميم تحريري وحكاية بصرية متحركة بالذكاء الاصطناعي.",filterAll:"جميع الأعمال",filterBrand:"العلامات والتصميم التحريري",filterMotion:"الحركة البصرية بالذكاء الاصطناعي",motionLabel:"الحركة والحكاية البصرية بالذكاء الاصطناعي",n1:"<bdi>Lilly’s</bdi>",n2:"<bdi>Alpa Academy</bdi>",n3:"تصميم الكتب",s1:"مكان صورة المشروع · <bdi>4:5</bdi>",s3:"مكان صورة المشروع · صفحتان متقابلتان",c1:"تجديد العلامة التجارية",c2:"الهوية البصرية",c3:"أعمال مختارة",ai1:"إعلانات بالذكاء الاصطناعي",ai2:"حكايات بالذكاء الاصطناعي",ai3:"تجارب بصرية بالذكاء الاصطناعي",aiRole1:"المفهوم · الإدارة الفنية · إنتاج الذكاء الاصطناعي",aiRole2:"المفهوم · الإخراج · الحركة",aiRole3:"البحث · الإخراج البصري · ما بعد الإنتاج",videoPlaceholder:"مكان معاينة الفيديو",abt:"نبذة",intro:"أنا عبير، مصمّمة غرافيك ومديرة فنية. أحوّل الأفكار إلى هويات وصفحات وصور لها حكاية ترويها.",d1:"الإدارة الفنية",d3:"تصميم الكتب والمطبوعات",foot:"لنروِ <em>حكايتك.</em>",email:"البريد الإلكتروني",ig:"إنستغرام",li:"لينكدإن",addE:"أضيفي بريدك",addI:"أضيفي حسابك",addL:"أضيفي ملفك",up:"إلى الأعلى ↑"};
+const ar={pc:"مكان صورتك",scroll:"مرّر للاستكشاف",work:"الأعمال",about:"نبذة",contact:"تواصل",h1:"عقل مبدع. حكايات بصرية.",role:"مصمّمة غرافيك ومديرة فنية",cta:"استكشف أعمالي",sel:"أعمال مختارة",selp:"علامات تجارية وتصميم تحريري وحكاية بصرية متحركة بالذكاء الاصطناعي.",filterAll:"جميع الأعمال",filterBrand:"العلامات والتصميم التحريري",filterMotion:"الحركة البصرية بالذكاء الاصطناعي",motionLabel:"الحركة والحكاية البصرية بالذكاء الاصطناعي",n1:"<bdi>Lilly’s</bdi>",n2:"<bdi>Alpa Academy</bdi>",n3:"تصميم الكتب",s1:"مكان صورة المشروع · <bdi>4:5</bdi>",s3:"مكان صورة المشروع · صفحتان متقابلتان",c1:"تجديد العلامة التجارية",c2:"الهوية البصرية",c3:"أعمال مختارة",ai1:"إعلانات بالذكاء الاصطناعي",ai2:"حكايات بالذكاء الاصطناعي",ai3:"تجارب بصرية بالذكاء الاصطناعي",aiRole1:"المفهوم · الإدارة الفنية · إنتاج الذكاء الاصطناعي",aiRole2:"المفهوم · الإخراج · الحركة",aiRole3:"البحث · الإخراج البصري · ما بعد الإنتاج",videoPlaceholder:"مكان معاينة الفيديو",abt:"نبذة",intro:"أنا عبير، مصمّمة غرافيك ومديرة فنية. أحوّل الأفكار إلى هويات وصفحات وصور لها حكاية ترويها.",d1:"الإدارة الفنية",d3:"تصميم الكتب والمطبوعات",toolsHeading:"الأدوات",foot:"لنروِ <em>حكايتك.</em>",email:"البريد الإلكتروني",ig:"إنستغرام",li:"لينكدإن",addE:"أضيفي بريدك",addI:"أضيفي حسابك",addL:"أضيفي ملفك",up:"إلى الأعلى ↑"};
 const els=[...document.querySelectorAll('[data-t]')];
 const en=els.map(e=>e.innerHTML);
 const btn=document.getElementById('lang'), root=document.documentElement;
