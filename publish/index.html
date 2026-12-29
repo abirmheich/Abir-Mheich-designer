@@ -118,6 +118,7 @@ h2{font:400 clamp(2.6rem,6vw,5.5rem)/1 var(--serif);letter-spacing:-.02em}
 .p4{grid-column:1/7}.p5{grid-column:7/13;margin-top:clamp(0px,8vw,120px)}.p6{grid-column:2/12}
 .work article[hidden]{display:none}
 .motion-card .frame{border-radius:2px;background:#171416}
+.motion-card .p4-frame.cover-frame{background:#171416 var(--img) center/cover no-repeat}
 .motion-card .frame::before{border-color:rgba(245,240,232,.5)}
 .motion-card .frame::after{content:"";position:absolute;inset:auto 18px 18px;height:1px;background:linear-gradient(90deg,var(--blush) 32%,rgba(245,240,232,.2) 32%)}
 .motion-card .cap p{color:var(--burgundy)}
@@ -129,14 +130,14 @@ h2{font:400 clamp(2.6rem,6vw,5.5rem)/1 var(--serif);letter-spacing:-.02em}
 .video-placeholder span{position:absolute;bottom:30px;left:30px;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
 .video-placeholder em{position:absolute;right:28px;top:24px;width:46px;height:46px;border:1px solid rgba(245,240,232,.7);border-radius:50%;display:grid;place-items:center;font-style:normal}
 .video-placeholder em::before{content:"";width:0;height:0;border-block:6px solid transparent;border-inline-start:9px solid var(--ivory);margin-inline-start:3px}
-.motion-card .p4-frame{aspect-ratio:16/10}.motion-card .p5-frame{aspect-ratio:4/5}.motion-card .p6-frame{aspect-ratio:21/9}
+.motion-card .p4-frame{aspect-ratio:3/2}.motion-card .p5-frame{aspect-ratio:4/5}.motion-card .p6-frame{aspect-ratio:21/9}
 .frame{position:relative;display:grid;place-items:center;text-align:center;aspect-ratio:4/5;background:var(--img,none) center/cover;background-color:var(--tone);color:var(--fg);overflow:hidden}
 .p1 .frame::before{display:none}
 .p2 .frame{background-image:none}
 .p2 .frame::before,.p2 .frame i{display:none}
 .p2 .frame::after{content:"";position:absolute;inset:0;background:var(--img) center/cover;transition:transform .6s ease}
 @media(prefers-reduced-motion:no-preference){.p2>a:hover .frame::after,.p2>a:focus-visible .frame::after{transform:scale(1.04)}}
-.p3 .frame{aspect-ratio:21/9}
+.p3 .frame{aspect-ratio:1.42}
 /* crop marks and margin guides: the designer's empty artboard */
 .frame{transition:translate .4s}
 .work article:hover .frame{translate:0 -8px}
@@ -156,6 +157,8 @@ h2{font:400 clamp(2.6rem,6vw,5.5rem)/1 var(--serif);letter-spacing:-.02em}
 .ph b{display:block;font:italic 400 clamp(1.6rem,3.6vw,3.2rem)/1.2 var(--serif)}
 .ph span{font-size:.8rem}
 .cap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 20px;padding-top:18px}
+.p1>a{display:flex;flex-direction:column}
+.p1 .cap{display:grid;justify-items:start;gap:4px;padding-top:18px}
 h3{font:500 clamp(1.6rem,2.6vw,2.3rem)/1.2 var(--serif)}
 .cap p{font-size:.9rem;color:var(--burgundy);font-weight:600}
 
@@ -165,8 +168,8 @@ h3{font:500 clamp(1.6rem,2.6vw,2.3rem)/1.2 var(--serif)}
 .about p.big{font:300 clamp(1.5rem,2.9vw,2.6rem)/1.55 var(--sans);text-wrap:balance}
 .disc{list-style:none;display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:48px;padding-top:24px;border-top:1px solid var(--ink);font-weight:500}
 .tools{display:grid;gap:6px;margin-top:24px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--ink) 35%,transparent)}
-.tools-label{color:var(--burgundy);font:600 .68rem/1.4 var(--sans);letter-spacing:.16em}
-.tools-list{color:color-mix(in srgb,var(--ink) 78%,var(--burgundy));font-size:.9rem}
+.tools-label{color:var(--burgundy);font:600 .72rem/1.4 var(--sans);letter-spacing:.16em}
+.tools-list{color:color-mix(in srgb,var(--ink) 78%,var(--burgundy));font-size:1rem}
 :root[lang="ar"] .tools-label{font-size:.85rem;letter-spacing:0}
 
 footer :focus-visible{outline-color:var(--ivory)}
@@ -208,7 +211,7 @@ footer h2 em{color:var(--blush)}
 @media (max-width:820px){
   .about div{grid-template-columns:minmax(0,1fr)}
   .p1,.p2,.p3{grid-column:1/13;margin-top:0}
-  .p3 .frame{aspect-ratio:4/5}
+  .p3 .frame{aspect-ratio:1.42}
   .contacts{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:600px){
@@ -300,7 +303,7 @@ h1{font-size:10vw !important}
     </article>
     <article class="p3" data-category="branding">
       <a href="books.html" aria-label="View book design case study">
-      <div class="frame" style="--img:url('assets/books/books-cover.jpg');--tone:#292522;--fg:#F5F0E8"><i></i><i></i><i></i><i></i></div>
+      <div class="frame" style="--img:url('assets/books/library-home.png');--tone:#292522;--fg:#F5F0E8"><i></i><i></i><i></i><i></i></div>
       <div class="cap"><h3 data-t="n3">Book Design</h3><p data-t="c3">Selected Works</p></div>
       </a>
     </article>
@@ -310,16 +313,14 @@ h1{font-size:10vw !important}
     </div>
     <article class="p4 motion-card" data-category="motion">
       <a href="ai-commercials.html" aria-label="View AI Commercials case study">
-        <div class="frame p4-frame">
-          <video class="motion-preview" muted loop playsinline preload="metadata" aria-label="AI Commercials video preview"></video>
-          <div class="video-placeholder"><em aria-hidden="true"></em><b data-t="ai1">AI<br>Commercials</b><span data-t="videoPlaceholder">Video preview placeholder</span></div>
+        <div class="frame p4-frame cover-frame" style="--img:url('assets/motion/ai-commercials-cover.png')">
           <i></i><i></i><i></i><i></i>
         </div>
         <div class="cap"><h3 data-t="ai1">AI Commercials</h3><p data-t="aiRole1">Concept · Art Direction · AI Production</p></div>
       </a>
     </article>
     <article class="p5 motion-card" data-category="motion">
-      <a href="ai-storytelling.html" aria-label="View AI Storytelling case study">
+      <a href="coming-soon.html?project=storytelling" aria-label="AI Storytelling — coming soon">
         <div class="frame p5-frame">
           <video class="motion-preview" muted loop playsinline preload="metadata" aria-label="AI Storytelling video preview"></video>
           <div class="video-placeholder"><em aria-hidden="true"></em><b data-t="ai2">AI<br>Storytelling</b><span data-t="videoPlaceholder">Video preview placeholder</span></div>
@@ -329,7 +330,7 @@ h1{font-size:10vw !important}
       </a>
     </article>
     <article class="p6 motion-card" data-category="motion">
-      <a href="ai-visual-experiments.html" aria-label="View AI Visual Experiments case study">
+      <a href="coming-soon.html?project=visual-experiments" aria-label="AI Visual Experiments — coming soon">
         <div class="frame p6-frame">
           <video class="motion-preview" muted loop playsinline preload="metadata" aria-label="AI Visual Experiments video preview"></video>
           <div class="video-placeholder"><em aria-hidden="true"></em><b data-t="ai3">AI Visual<br>Experiments</b><span data-t="videoPlaceholder">Video preview placeholder</span></div>
